@@ -1,6 +1,6 @@
-#============================================================================
+#==========================================================================
 # README.md
-#============================================================================
+#==========================================================================
 <!-- HERO HEADER -->
 <h1 align="center">
   <img
@@ -37,7 +37,7 @@ Tracks:
 - Average attempts
 - Stats  per difficulty
 
-###✅ OOP + Modular Architecture
+##✅ OOP + Modular Architecture
 - 'NumberGuessGame' class
 - Utility functions
 - Easy future upgrades
@@ -45,8 +45,8 @@ Tracks:
 ---
 
 ## 📂PROJECT STRUCTURE
-number-guessing-game/ | ————game.py |  ————scores.json | ————
-README.md |  ———— LICENSE |———— requirements.txt
+number-guessing-game/ |————scores.json | ————
+README.md |———— LICENSE
 'score.json' is generated automatically after your first game.
 ---
 
